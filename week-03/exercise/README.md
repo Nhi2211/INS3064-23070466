@@ -30,4 +30,4 @@ A session counter survives separate requests. The server checks the lock before 
 Checking for a zero divisor before division avoids a runtime error.
 
 ## Demo video
-Pending upload.
+https://youtu.be/iuqnWL5XcWM
