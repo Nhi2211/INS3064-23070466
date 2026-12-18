@@ -25,4 +25,4 @@ A nested loop can generate rows and columns. The remainder operator tests whethe
 To exclude perfect squares such as 49 from the primes, the divisor loop includes the square root itself.
 
 ## Demo video
-Pending upload.
+(https://youtu.be/FnkxikzokcQ)
