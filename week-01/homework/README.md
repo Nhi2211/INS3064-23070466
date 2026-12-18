@@ -24,4 +24,5 @@ PHP can generate several HTML elements from one array. The shorthand echo tag pr
 The server clock may use a different time zone. The script sets Asia/Ho_Chi_Minh before calling `date('d M Y, H:i')` so that the footer shows Vietnam time at page load.
 
 ## Demo video
-Pending upload.
+## Demo video
+[Watch Homework 01 on YouTube](https://youtu.be/E8tclGWyhzs)
