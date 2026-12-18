@@ -26,4 +26,4 @@ PHP runs on the server before the browser displays the HTML. A foreach loop lets
 The night period crosses midnight. I checked the three daytime ranges first and used the final else branch for both 22–23 and 0–4.
 
 ## Demo video
-Pending upload.
+[Watch Exercise 01 on YouTube](https://youtu.be/p_q0rnVUctA)
