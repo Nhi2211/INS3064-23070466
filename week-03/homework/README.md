@@ -31,4 +31,4 @@ Session data remains available after a redirect. The passwords are checked and d
 A new registration clears any earlier survey so that the summary cannot mix two responses.
 
 ## Demo video
-Pending upload.
+https://youtu.be/h5rlx3VhT8o
