@@ -23,4 +23,4 @@ A for loop sums the scores. A foreach loop processes each student. Sorting the f
 Using inclusive lower bounds in descending order gives 90 an A, 80 a B, 70 a C and 60 a D. The sample data also tests all zeros, all hundreds and a single zero among passing scores.
 
 ## Demo video
-Pending upload.
+(https://youtu.be/gfDQOCknU6A)
