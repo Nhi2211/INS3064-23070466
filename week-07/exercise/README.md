@@ -27,4 +27,4 @@ A5 includes Giang Vo with zero orders. B5 filters category averages after groupi
 A6 is empty because each product occurs in an order line. C2 is empty because Toys has no products, so no one has bought from all five categories.
 
 ## Demo video
-Pending upload.
+https://youtu.be/3EIldFMK8jo.
