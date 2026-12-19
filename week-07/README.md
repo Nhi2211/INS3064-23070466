@@ -3,7 +3,7 @@ Hoang Thi Yen Nhi · 23070466 · INS3064
 
 | Assignment | Source | Video |
 |---|---|---|
-| Exercise 07 | [Shop joins and reports](exercise/) | Pending upload |
+| Exercise 07 | [Shop joins and reports](exercise/) | https://youtu.be/3EIldFMK8jo |
 | Homework 07 | [Advanced bookstore queries](homework/) | [Watch Homework 07](https://youtu.be/XDyiEo_x5j4) |
 
 ## Run order
